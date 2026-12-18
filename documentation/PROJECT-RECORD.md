@@ -1,0 +1,9 @@
+# Public project record
+
+Create content/projects/<slug>/project.json. A slug is lowercase ASCII with hyphens; it is a public editorial identifier, never the private repository ID. All fields are required; unknown fields fail validation. Do not add a record until all public statements and amounts are cleared. Use the eight financial field names in tools/build.py. Amounts are non-negative whole euros, with negotiation_low <= acquisition <= negotiation_high. No invented zero when the value is unknown: leave the project in private intake until its financial reference can be assessed, and record the coverage gap in the private programme. Underlying financial estimates are independently documented in the private dossier; the public view states what kind of references the amounts represent.
+
+Record fields: slug, title, reference_name, category, edition, summary, application, evidence, limitations, display_caption, interview (at least one question/answer pair; final editorial gate requires the full house-style interview), financial (eight values). The final content pipeline must add public source links as reviewed structured records. The initial prototype only handles text.
+
+Project updates use the same slug. The model rejects duplicate reference names and refuses unknown fields, private identifier patterns, raw commit hashes and direct GitHub or Drive links. Avoid publishing secrets or reconstructive details even when these filters do not detect them. The filter is a limited mechanical safeguard; the private clearance process is mandatory.
+
+The build stages all outputs before writing. It compares bytes; unchanged files are not rewritten. Removed records remove generated project routes from the marked output directory. Never point the output at a directory containing manually edited pages. A manifest records generated files. For deployment use a release candidate, validate independently, and deploy a complete static output directory.
