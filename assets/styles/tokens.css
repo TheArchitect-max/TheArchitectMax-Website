@@ -1,0 +1,27 @@
+:root {
+  --ta-background: #070604;
+  --ta-panel: #0D0A07;
+  --ta-secondary-panel: #120D09;
+  --ta-ivory: #EEE5D6;
+  --ta-gold: #C9A468;
+  --ta-muted-gold: #B99B6B;
+  --ta-wine: #4A211D;
+  --ta-muted-text: #A79B8B;
+  --ta-dim: #948879;
+  --ta-surface-page: var(--ta-background);
+  --ta-surface-panel: var(--ta-panel);
+  --ta-surface-secondary: var(--ta-secondary-panel);
+  --ta-surface-accent: var(--ta-wine);
+  --ta-text-primary: var(--ta-ivory);
+  --ta-text-secondary: var(--ta-muted-text);
+  --ta-text-tertiary: var(--ta-dim);
+  --ta-text-accent: var(--ta-muted-gold);
+  --ta-link: var(--ta-gold);
+  --ta-border-functional: var(--ta-muted-gold);
+  --ta-border-decorative: var(--ta-wine);
+  --ta-focus: var(--ta-ivory);
+  --ta-button-fill: var(--ta-gold);
+  --ta-button-text: var(--ta-background);
+  --ta-button-hover: var(--ta-ivory);
+  --ta-button-active: var(--ta-muted-gold);
+}
