@@ -1,5 +1,12 @@
 # TheArchitectMax — Website
 
+<!-- work-record-20261219 -->
+> **Work reviewed on 19 December 2026** · [Revision evidence](WORK_RECORD.md)
+>
+> The README describes a publication foundation. Completion of migration and disclosure review remain release conditions.
+<!-- /work-record-20261219 -->
+
+
 Static publication foundation. The website presents the owner’s approved public portfolio, Journal and interviews. No product runtime, private source material, account system, payment processing, database, or external server is part of this repository.
 
 ## Structure
